@@ -12,3 +12,7 @@ jobs:
 
       - name: Check Docker Version
         run: docker --version
+      - name: Build Backend Image
+        run: docker build -t construction-backend ./backend
+      - name: Build Frontend Image
+        run: docker build -t construction-frontend ./frontend
