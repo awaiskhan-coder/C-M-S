@@ -19,7 +19,7 @@ app.use(cors());
 app.use(express.json());
 
 app.get("/", (req, res) => {
-  res.send("Construction Management API Running...");
+  res.send("Construction Management API Running - Version 2!");
 });
 app.use("/api/projects", projectRoutes);
 app.use("/api/labor", laborRoutes);
